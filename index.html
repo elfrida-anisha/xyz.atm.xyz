@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Verification Demo</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #eef2f7;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  width: 370px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px #00000012;
+}
+
+.logo {
+  text-align: center;
+  color: #163d70;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.tag {
+  text-align: center;
+  color: #999;
+  font-size: 11px;
+  margin: 7px 0 30px;
+}
+
+h2 {
+  font-size: 21px;
+  color: #1c2d43;
+}
+
+p {
+  font-size: 13px;
+  color: #788598;
+  line-height: 1.6;
+}
+
+label {
+  display: block;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #394b62;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border: 1px solid #dce2ea;
+  border-radius: 6px;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  background: #205b9c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.notice {
+  background: #fff4df;
+  padding: 12px;
+  margin-top: 20px;
+  color: #93671f;
+  font-size: 11px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+#message {
+  display: none;
+  background: #e6f5eb;
+  color: #176b3b;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  font-size: 10px;
+  color: #aaa;
+  margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="logo">XYZ FINANCIAL</div>
+  <div class="tag">CYBERSECURITY AWARENESS DEMO</div>
+
+  <h2>Account Verification</h2>
+
+  <p>
+    This fictional demonstration shows how a suspicious
+    website may request account verification.
+  </p>
+
+  <form id="demoForm">
+
+    <label>Demo Username</label>
+    <input type="text" placeholder="Enter demo username"
+      autocomplete="off">
+
+    <label>Demo Password</label>
+    <input type="password" placeholder="Enter any dummy text"
+      autocomplete="off">
+
+    <button type="submit">Continue</button>
+
+  </form>
+
+  <div id="message">
+    <strong>Phishing Awareness Alert!</strong>
+    <p>
+      You interacted with a simulated login page.
+      Always verify the actual domain before trusting a website.
+      HTTPS alone does not establish legitimacy.
+    </p>
+  </div>
+
+  <div class="notice">
+    Educational simulation — Never enter real credentials.
+  </div>
+
+  <footer>BEYOND HTTPS | SECURITY AWARENESS PROJECT</footer>
+
+</div>
+
+<script>
+document.getElementById("demoForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  this.style.display = "none";
+  document.getElementById("message").style.display = "block";
+});
+</script>
+
+</body>
+</html>
